@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заповеди — Мироздания</title>
+    <style>
+        body {
+            background-image: url(school.png);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+      
+        .back-btn {
+            position: fixed;
+            top: 25px;
+            left: 25px;
+            background: rgb(163, 144, 95);
+            color: black;
+            text-decoration: none;
+            border: 2px solid black;
+            border-radius: 10px;
+            box-shadow: 4px 4px 0px black;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            z-index: 20;
+        }
+
+    
+        .flower-left, .flower-right {
+            position: fixed;
+            bottom: 0;
+            width: 220px;
+            z-index: 10;
+            pointer-events: none;
+        }
+
+        .flower-left {
+            left: 0;
+        }
+
+        .flower-right {
+            right: 0;
+            transform: scaleX(-1);
+        }
+
+ 
+        .main-box {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            padding: 20px;
+            z-index: 2;
+        }
+
+        .ppp {
+            height: 450px;
+            width: auto;
+            display: block;
+        }
+
+        .layer {
+            background: rgb(163, 144, 95);
+            color: black;
+            border: 2px solid black;
+            border-radius: 10px;
+            box-shadow: 6px 6px 0px black;
+            padding: 30px 40px;
+            width: fit-content;
+            white-space: pre-line;
+            line-height: 1.5;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+ 
+    <a class="back-btn" href="index.html">← На главную</a>
+
+ 
+
+    <div class="main-box">
+        <img class="ppp" src="mcyay.png" alt="Персонаж">
+        <div class="layer">вселенная создала нас и 
+это уже достижения
+Ничего плохого быть не может
+если что-то и происходит 
+это специально потому-что
+вселленная о нас заботится</div>
+    </div>
+
+</body>
+</html>
